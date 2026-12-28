@@ -1,0 +1,16 @@
+LIBRARY xinput1_4
+EXPORTS
+    XInputEnable @5
+    XInputGetState @2
+    XInputSetState @3
+    XInputGetCapabilities @4
+    XInputGetBatteryInformation @7
+    XInputGetKeystroke @8
+    XInputGetAudioDeviceIds @10
+    XInputOrdinal100 @100 NONAME
+    XInputOrdinal101 @101 NONAME
+    XInputOrdinal102 @102 NONAME
+    XInputOrdinal103 @103 NONAME
+    XInputOrdinal104 @104 NONAME
+    XInputOrdinal108 @108 NONAME
+    XInputOrdinal109 @109 NONAME
